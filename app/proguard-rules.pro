@@ -1,0 +1,1 @@
+# KRYPTX ProGuard rules
